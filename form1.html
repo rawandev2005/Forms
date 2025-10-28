@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form1</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form action="" method="post">
+        <label for="firstname">First Name:</label>
+        <input type="text" name="firstname" id="firstname" required tabindex="1">
+        <label for="lastname">Last Name:</label>
+        <input type="text" name="lastname" id="lastname" required tabindex="2">
+        <br><br>
+        <label for="date">Date of birth:</label>
+        <input type="date" name="date" id="date" required tabindex="3">
+        <b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Gender:</b>
+        <input type="radio" name="gender" value="male" id="male" required tabindex="4">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="female" id="female">
+        <label for="female">Female</label>
+        <br><br>
+        <label for="phone">Phone:</label>
+        <input type="tel" name="phone" id="phone" required tabindex="5">
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required tabindex="6">
+        <br><br>
+        <h2>Address</h2>
+        <input type="text" name="street" id="street" placeholder="Street Address"
+         required tabindex="7">
+        <br><br>
+        <input type="text" name="address" id="adress" placeholder="Street Address Line2"
+         required tabindex="8">
+        <br><br>
+        <input type="text" name="city" id="city" placeholder="City" required tabindex="9">
+        <input type="text" name="state" id="state" placeholder="State" required tabindex="10">
+        <br><br>
+        <input type="number" name="code" id="code" placeholder="Postal/Zip Code"
+         required tabindex="11">
+        <select name="country" id="country" required tabindex="12">
+            <option value="sy" selected>Syria</option>
+            <option value="eg">Eygpt</option>
+            <option value="ch">China</option>
+        </select>
+        <br><br>
+        <b>Level of Education:</b>
+        <input type="checkbox" name="college" id="college" tabindex="13">
+        <label for="college">College</label>
+        <input type="checkbox" name="bachelor" id="bachelor" tabindex="14">
+        <label for="bachelor">Bachelor's degree</label>
+        <input type="checkbox" name="master" id="master" tabindex="15">
+        <label for="master">Master's degree</label>
+        <br><br>
+        <label for="note">Anything else worth notimg about you.</label>
+        <br>
+        <textarea name="note" id="note" cols="40" rows="4" tabindex="16"></textarea>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" required tabindex="17">
+        <label for="confirmpass">Confirm Password:</label>
+        <input type="password" name="confirmpass" id="confirmpass" required tabindex="18">
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

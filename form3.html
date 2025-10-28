@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form3</title>
+</head>
+<body>
+    <form action="" method="post">
+        <h1>Basic HTML Form</h1>
+        <fieldset>
+            <legend>Name</legend>
+            <label for="firstname">First Name</label>
+            <br>
+            <input type="text" name="firstname" id="firstname" required>
+            <br><br>
+            <label for="lastname">Last Name</label>
+            <br>
+            <input type="text" name="lastname" id="lastname" required>
+        </fieldset>
+        <fieldset>
+            <legend>Other Questions</legend>
+            Choose a drink:
+            <br>
+            <input type="radio" name="drink" value="coffee" id="coffee">
+            <label for="coffee">coffee</label>
+            <br>
+            <input type="radio" name="drink" value="tea" id="tea" checked>
+            <label for="tea">tea</label>
+            <br>
+            <input type="radio" name="drink" value="hot chocolate" id="hot chocolate">
+            <label for="hot chocolate">hot chocolate</label>
+            <br><br>
+            What ice cream do you like?
+            <br>
+            <input type="checkbox" name="chocolate" id="chocolate">
+            <label for="chocolate">Chocolate</label>
+            <br>
+            <input type="checkbox" name="pudding" id="pudding">
+            <label for="pudding">Chocolate Pudding</label>
+            <br>
+            <input type="checkbox" name="butter" id="butter" checked>
+            <label for="butter">Chocolate Pudding Butter</label>
+            <br>
+            <input type="checkbox" name="vanilla" id="vanilla">
+            <label for="vanilla">Vanilla</label>
+            <br>
+            <input type="checkbox" name="strawberry" id="strawberry">
+            <label for="strawberry">Strawberry</label>
+            <br><br>
+            Select a school:
+            <br>
+            <select name="school" id="school">
+                <option value="pri">primary school</option>
+                <option value="pre">preparatory school</option>
+                <option value="secondary">secondary school</option>
+            </select>
+            <br><br>
+            Please provide comments:
+            <br>
+            <textarea name="comment" id="comment" rows="4" cols="30"></textarea>
+        </fieldset>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

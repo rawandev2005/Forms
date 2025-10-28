@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form4</title>
+</head>
+<body>
+    <form action="" method="post">
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label for="salutation">Salutation</label>
+            <br>
+            <select name="sa" id="sa">
+                <option value="hello">hello</option>
+                <option value="hi">hi</option>
+                <option value="morning">morning</option>
+            </select>
+            <br><br>
+            <label for="firstname">First Name:</label>
+            <input type="text" name="firstname" id="firstname" required
+             placeholder="enter your firstname">
+            <br><br>
+            <label for="lastname">Last Name:</label>
+            <input type="text" name="lastname" id="lastname" required
+             placeholder="enter your lastname">
+            <br><br>
+            Gender:
+            <input type="radio" name="gender" value="male" id="male" checked>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" value="female" id="female">
+            <label for="female">Female</label>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required
+             placeholder="enter your email">
+            <br><br>
+            <label for="date">Date of Birth:</label>
+            <input type="date" name="date" id="date" required>
+            <br><br>
+            <label for="address">Address:</label>
+            <br>
+            <textarea name="address" id="address" cols="33" rows="3" required
+             placeholder="enter your address"></textarea>
+            <br><br>
+            <button type="submit">Submit</button>
+        </fieldset>
+    </form>
+</body>
+</html>

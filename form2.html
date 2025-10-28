@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form2</title>
+</head>
+<body>
+    <form action=""  method="post">
+        <table border="2">
+            <tr>
+                <th>Information</th>
+                <th>Inputs Field</th>
+            </tr>
+            <tr>
+                <td><label for="name">Name:</label></td>
+                <td><input type="text" name="" id="name" autofocus required tabindex="1"></td>
+            </tr>
+            <tr>
+                <td><label for="email">E-mail:</label></td>
+                <td><input type="email" name="email" id="email" required tabindex="2"></td>
+            </tr>
+            <tr>
+                <td><label for="department:">Department:</label></td>
+                <td>
+                    <input type="radio" name="dep" value="programming" id="programming"
+                     checked required tabindex="3">
+                    <label for="programming">Programming</label>
+                    <br>
+                    <input type="radio" name="dep" value="networking" id="networking">
+                    <label for="networking">Networking</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="gender">Gender:</label></td>
+                <td>
+                    <select name="gender" id="gender" required tabindex="4">
+                        <option value="male" selected>Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="notes">Your Notes</label></td>
+                <td><textarea name="notes" id="notes" rows="4"
+                    cols="20" tabindex="5"></textarea></td>
+            </tr>
+            <tr>
+                <td><button type="reset" tabindex="6">reset values</button></td>
+                <td><button type="submit" tabindex="7">send values</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
